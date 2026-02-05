@@ -56,7 +56,7 @@ The User module handles all user interactions, from registration to booking.
 ### Steps to Run
 1. Clone the repository  
    ```bash
-   git clone https://github.com/your-username/xplore-tourism-system.git
+   git clone https://github.com/maazil02/Xplore--The-Tourism-Management-System.git 
 2. Open the project in your preferred IDE
 3. Configure MySQL database using mysql.txt file and update DB credentials in the project
 4. Run the main application file<br/><br/>
